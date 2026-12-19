@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — 2026-12-19
+
+- Added `long-form-tutorial-editing`: the house style and pipeline for long screen-recorded tutorials (cut list with
+  automatic time-lapses and fast-forward badges, pointer redraw, privacy pass, dubbed parts without camera, music bed,
+  split 4K60 render, subtitles by parallel translation, upload copy). References: pipeline, privacy, corrections log.
+
 ## Unreleased — 2026-10-26
 
 - The repository is now public.

@@ -64,6 +64,14 @@ The explainer-shorts look, triggered by *"is style mein"* or *"behind-me caption
 </tr>
 </table>
 
+### 🖥️ `long-form-tutorial-editing`
+**For long screen-recorded tutorials and build logs (10–60 min, landscape, 4K60).**
+
+Still silences cut, silent working stretches turned into time-lapses with a visible fast-forward badge, the mouse pointer
+redrawn, the camera always mirrored (and hidden where the voice was dubbed later), private data pixelated, chapter
+slabs, tip chips, a soft original music bed, English .srt and the YouTube upload copy.
+[Read the skill →](skills/long-form-tutorial-editing/SKILL.md)
+
 ## ⚡ Install
 
 <details open>
@@ -74,7 +82,7 @@ The explainer-shorts look, triggered by *"is style mein"* or *"behind-me caption
 ```bash
 git clone https://github.com/thisisfaizi/Video-Editing-Skill.git
 cd Video-Editing-Skill
-./scripts/install.sh        # symlinks both skills into ~/.claude/skills/
+./scripts/install.sh        # symlinks every skill into ~/.claude/skills/
 ```
 
 The skills are symlinked, so `git pull` updates them in place. To install into one project only:
