@@ -48,6 +48,10 @@ same LUFS as the enhanced parts, noise floor under -46 dB.
 - Audio: `atrim` per piece with 8 ms fades at every join; lapse pieces muted (`volume=0`) at the exact sample length.
 - Voice `loudnorm=I=-14:TP=-1.5:LRA=11`. Cold-open pieces cut separately (screen scaled for the cold-open card).
 - The screen and camera cuts are independent of the audio: run them as parallel processes.
+- **Frame counts from the cumulative edit time**, not per piece: give piece i `round(dst_end*fps) - round(dst_in*fps)`
+  frames. Rounding each piece on its own drifted a 30 fps camera 0.7 s behind the voice over 80 time-lapses.
+- Memory: never hold a whole film's audio as float64 in numpy (several GB); stream in blocks. macOS grows swap on the
+  boot disk, and that once filled the disk mid-encode and killed two ffmpeg jobs.
 
 ## cursor.py: pointer + privacy pass
 
