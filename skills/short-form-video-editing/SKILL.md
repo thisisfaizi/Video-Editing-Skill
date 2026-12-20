@@ -136,6 +136,14 @@ These come from the user's own feedback on earlier edits. The numbers are the on
       - At most 2 font families per frame.
       - No overlapping or cut-off text, and no stretched or pixelated images.
       - Check all of this on the contact sheet (correction 20).
+23. **The speaker's own camera is ALWAYS mirrored, in every shot, with no exceptions** (user, 2026-11-08, after the second time: "from 14 minute to 17 minute the camera video is not mirrored, you made this mistake 2nd time").
+    - This covers the face bubble, full-frame camera, punch-ins, half-screen cards, reels and shorts, long-form and short-form.
+    - It includes the moments when he holds a phone, paper or product up to the lens. **Never un-mirror to make text on a held screen readable.** If that text matters, show it separately (a screen recording, B-roll or a caption), not by flipping the camera.
+    - Before every render, check the timeline data: every camera flip/scale value must be mirrored (e.g. one `scaleX: -1` everywhere), and look at a still from each held-phone stretch.
+24. **When a reel is about software, show the whole app window, complete and uncropped** (user, 2026-11-08, Part 4 Short: "you are showing the Unity dashboard very low and in a mobile mockup ... focusing too much on the game ... show the Unity backend too ... complete, so it is not cutting").
+    - The main picture of every screen beat is the full app window (all panels visible) as a large rounded card, never only a phone-shaped crop of one panel.
+    - For detail, add a magnified **lens card** below it that shows the region being used, with a matching highlight frame on the full window and thin connector lines. The full window stays on screen while the lens is up.
+    - Phone-shaped crops are fine only when the subject really is a phone or emulator.
 
 ## The Golden Rule: inspiration is a reference, never a copy
 
